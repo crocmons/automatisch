@@ -70,9 +70,6 @@ web_modules/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
-.env.production
 
 # cypress environment variables file
 cypress.env.json
@@ -128,3 +125,4 @@ dist
 
 # MacOS finder preferences
 .DS_store
+config.bat
