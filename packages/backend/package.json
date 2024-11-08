@@ -5,10 +5,10 @@
   "description": "The open source Zapier alternative. Build workflow automation without spending time and money.",
   "type": "module",
   "scripts": {
-    "dev": "nodemon --exec node src/server.js",
+    "dev": "node init && nodemon --exec node src/server.js",
     "worker": "nodemon --exec node src/worker.js",
-    "start": "node src/server.js",
-    "start:worker": "node src/worker.js",
+    "start": "node init && node src/server.js",
+    "start:worker": "node init && node src/worker.js",
     "pretest": "APP_ENV=test node ./test/setup/prepare-test-env.js",
     "test": "APP_ENV=test vitest run",
     "test:watch": "APP_ENV=test vitest watch",
